@@ -1,27 +1,44 @@
-Cat vs Dog Image Classification – Task 03
+## 🐱🐶 Cat vs Dog Image Classification | Task 03
 
-This project classifies images as cats or dogs using Support Vector Machine (SVM). It’s part of my SkillCraft ML Internship. The notebook processes the dataset, extracts pixel features and trains an SVM classifier to recognize whether an input image contains a cat or a dog.
+This project focuses on classifying images as either cats or dogs using a machine learning approach. It was completed as part of my **SkillCraft ML Internship** and demonstrates how traditional ML models can be applied to image data.
 
-Tools
+The notebook uses a **Support Vector Machine (SVM)** classifier, where image pixel values are extracted as features to predict whether an input image contains a cat or a dog.
 
-Python, NumPy, Pandas, Matplotlib, Scikit-learn, PIL
+---
 
-What’s included
+## 🔧 Tools & Technologies
 
-* Loading and preprocessing image dataset
-* Feature extraction from image pixels
-* Splitting dataset into train and test sets
+* Python
+* NumPy
+* Pandas
+* Matplotlib
+* Scikit-learn
+* PIL
+
+---
+
+## 📌 What’s Included
+
+* Loading and preprocessing the image dataset
+* Extracting features from image pixels
+* Splitting data into training and testing sets
 * Training an SVM classification model
-* Checking accuracy and visualizing predictions
+* Evaluating accuracy and visualizing predictions
 
-Next steps
+---
 
-* Improve feature extraction using HOG or CNN-based embedding
-* Try deep learning models like CNN (TensorFlow / PyTorch)
-* Deploy the classifier using Streamlit for image upload prediction
+## 🚀 Next Steps
 
-Files
+* Improve feature extraction using HOG or CNN-based embeddings
+* Experiment with deep learning models such as CNNs (TensorFlow / PyTorch)
+* Deploy the classifier using Streamlit for image upload and prediction
 
-`Task_03_Cat_vs_Dog.ipynb`
-`README.md`
+---
+
+## 📂 Files
+
+* `Task_03_Cat_vs_Dog.ipynb`
+* `README.md`
+
+---
 
